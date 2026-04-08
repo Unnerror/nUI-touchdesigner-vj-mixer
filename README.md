@@ -8,6 +8,37 @@ Built for live use at **SAT Satosphere** (Montreal). Designed as a TD-native alt
 
 ---
 
+## Problem
+
+Existing VJ tools (e.g. Resolume) are limited in:
+- compositing flexibility
+- access to advanced processing pipelines
+- integration with custom real-time systems
+
+TouchDesigner provides full control over rendering and processing, but lacks a scalable interface for live performance.
+
+## Solution
+
+nUI bridges this gap by combining:
+- TouchDesigner's full processing capabilities
+- a performance-ready clip launcher interface
+- scalable multi-channel architecture
+
+This allows:
+- custom compositing pipelines (per slot, channel, and master)
+- integration of generative networks and real-time systems
+- synchronized playback of complex visual setups (e.g. UE renders)
+
+## Use Cases
+
+- Live VJ performance
+- Fulldome projection (e.g. SAT Satosphere)
+- Multi-screen installations
+- Interactive media setups
+- Hybrid setups combining video playback and generative visuals
+
+---
+
 ## Demo
 
 ▶️ **[Live Demo Video](https://youtu.be/lboYgghbt6w)**
