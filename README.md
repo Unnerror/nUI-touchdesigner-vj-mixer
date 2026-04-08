@@ -98,7 +98,7 @@ On start, `execute_on_start` registers a `systems` dictionary into TD's storage 
 | Dedicated VRAM (8 active channels) | ~3.4 GB | ~3.7 GB |
 | Simultaneous channels | 8 | 8 |
 | Switch latency | 0 frames | 0 frames |
-| Max tested clips | 160 | — |
+| Max tested clips | 160 | 160 |
 | GPU utilization | 48% | 48% |
 
 *Benchmarked on RTX 4080 Laptop GPU (12 GB). nUI used HAP codec, Resolume used DXV — optimal native codec for each.*
