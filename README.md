@@ -63,8 +63,10 @@ The naive approach — one `moviefilein` per slot — collapses under real conte
 Instead, each of the 8 channels uses **two** `moviefilein` operators (A and B). Only the active clip occupies VRAM at full resolution. When switching, the new clip loads into the idle player while the active one is still playing — then a `switch1` TOP flips instantly. No stutter, no black frame.
 
 Tested with 160 HAP clips (1–15 GB each, 4096×4096):
-- **nUI VRAM usage: ~3 GB** on a 3 GB card
-- **Resolume Arena VRAM usage: ~8 GB** on the same content (DXV codec, its native format)
+- **nUI VRAM usage: ~3.4 GB** (RTX 4080 Laptop, 12 GB card)
+- **Resolume Arena VRAM usage: ~3.7 GB** on the same content (DXV codec, its native format)
+
+Lower dedicated VRAM usage despite HAP being a higher-bandwidth codec than DXV — achieved through the dual MovieFileIn architecture where only 8 clips occupy GPU memory at any time, regardless of total library size.
 
 ### MVC in TouchDesigner
 Most TD projects mix logic, state, and UI into callbacks scattered across the node network. nUI separates these cleanly:
@@ -93,12 +95,13 @@ On start, `execute_on_start` registers a `systems` dictionary into TD's storage 
 
 | | nUI (HAP) | Resolume Arena (DXV) |
 |---|---|---|
-| GPU VRAM (160 clips) | ~3 GB | ~8 GB |
+| Dedicated VRAM (8 active channels) | ~3.4 GB | ~3.7 GB |
 | Simultaneous channels | 8 | 8 |
 | Switch latency | 0 frames | 0 frames |
 | Max tested clips | 160 | — |
+| GPU utilization | 48% | 48% |
 
-*Tested on identical content, each software using its optimal native codec.*
+*Benchmarked on RTX 4080 Laptop GPU (12 GB). nUI used HAP codec, Resolume used DXV — optimal native codec for each.*
 
 ---
 
