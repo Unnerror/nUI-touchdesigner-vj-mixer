@@ -147,6 +147,11 @@ Each slot has two modes (toggleable):
 | `stop` | Empty slot stops the channel |
 | `bypass` | Empty slot leaves channel unchanged |
 
+## Known Issues (v1.0)
+
+- Keyboard shortcuts (Ctrl+C/V/X) may conflict with TouchDesigner's own shortcuts when the network editor and UI are open simultaneously. Workaround: use right-click context menu or close the network editor during performance.
+- Minor UI scaling glitch on stop buttons observed in some configurations. Does not affect playback functionality.
+
 ---
 
 ## File Structure
