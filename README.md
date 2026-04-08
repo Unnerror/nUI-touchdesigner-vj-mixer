@@ -2,7 +2,9 @@
 
 A live performance VJ tool built natively in TouchDesigner — 8-channel HAP video mixer with a clip launcher grid, real-time compositing, and full MVC architecture in pure Python.
 
-Built for live use at **SAT Satosphere** (Montreal). Designed as a more VRAM-efficient and TD-native alternative to Resolume Arena.
+Built for live use at **SAT Satosphere** (Montreal). Designed as a TD-native alternative to Resolume Arena.
+
+**TL;DR:** Production-ready real-time VJ system · 160 clips loaded simultaneously · 8-channel 4096×4096 playbck · ~3.4 GB VRAM · zero-latency switching · Python MVC
 
 ---
 
